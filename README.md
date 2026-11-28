@@ -35,3 +35,23 @@ rekordbox on a PC did not detect the XDJ-AZ over Ethernet. Both devices were con
 In our case, the connection worked after turning off Wi-Fi. No manual IP address linking in rekordbox was needed for this solution.
 
 The [XDJ-AZ manual](https://downloads.support.alphatheta.com/manuals/all-in-one-dj-systems/XDJ-AZ/html/de/000COV_de/Anschl%C3%BCsse_%28Grundlegende_Methoden%29/Anschl%C3%BCsse_%28Grundlegende_Methoden%29.htm) states that LINK EXPORT over LAN or USB is unavailable while the device's built-in Wi-Fi is in use.
+
+---
+
+# XDJ-AZ：rekordbox LINK EXPORT 无法通过以太网连接
+
+**作者：Spicy Beef Szechuan**
+
+## 问题
+
+电脑上的 rekordbox 无法通过以太网识别 XDJ-AZ。两台设备均通过网线连接到同一个网络，但 XDJ-AZ 的内置 Wi-Fi 同时连接到了另一个网络。
+
+## 解决方法
+
+1. 关闭 XDJ-AZ 的内置 Wi-Fi。
+2. 将 XDJ-AZ 和电脑通过以太网连接到同一个网络。
+3. 在 rekordbox 中再次尝试 LINK EXPORT。
+
+在我们的案例中，关闭 Wi-Fi 后连接恢复正常。此解决方法无需在 rekordbox 中手动关联 IP 地址。
+
+AlphaTheta 的 [XDJ-AZ 使用说明书](https://downloads.support.alphatheta.com/manuals/all-in-one-dj-systems/XDJ-AZ/html/de/000COV_de/Anschl%C3%BCsse_%28Grundlegende_Methoden%29/Anschl%C3%BCsse_%28Grundlegende_Methoden%29.htm)指出，使用设备内置 Wi-Fi 时，无法通过 LAN 或 USB 使用 LINK EXPORT。
